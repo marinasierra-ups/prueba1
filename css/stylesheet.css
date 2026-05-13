@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root{
+--color-general: #66615b;
+--color-titulos: #111111;
+--fondo-azul: #f5fafd; 
+--color-iconos-naranja: #f5593d;
+--color-iconos-gris: #888;
+--fondo-footer: #252422;
+--letra-footer: #fff;
+}
+	
+body{
+	font-family: "Roboto", sans-serif;
+}
+
+#hero{
+	background: linear-gradient(90deg, rgba(255,115,45,1) 0%, rgba(255,49,108,1) 100%);
+	padding: 120px 0 80px;
+	overflow: hidden;
+}
+
+
+.hero-text{
+	color: var(--letra-footer);
+	text-align: left;
+}
+
+
+.titulo{
+	font-family: "Dosis", sans-serif;
+	font-size: 70px;
+	font-weight: 500;
+	line-height: 1.1;
+	margin-bottom: 25px;
+	color: var(--letra-footer);
+	max-width: 500px;
+}
+
+.btn-hero{
+	border: 2px solid var(--letra-footer);
+	color: var(--letra-footer);
+	padding: 14px 35px;
+	border-radius: 40px;
+	font-weight: 700;
+	font-size: 14px;
+}
+
+
+.btn-hero:hover{
+	background-color: var(--letra-footer);
+	color: #ff4b7a;
+}
+
+
+.hero-phone{
+	max-width: 520px;
+	transform: rotate(-10deg);
+}
+
+#features{
+	background-color: var(--letra-footer);
+	padding: 100px 0;
+}
+
+
+.feature-box{
+	gap: 25px;
+	align-items: flex-start;
+}
+
+
+.feature-icon i{
+	font-size: 42px;
+	color: var(--color-iconos-naranja);
+	margin-top: 5px;
+}
+
+
+.feature-text h3{
+	font-family: "Dosis", sans-serif;
+	font-size: 30px;
+	font-weight: 700;
+	color: var(--color-titulos);
+	margin-bottom: 15px;
+}
+
+
+.feature-text p{
+	color: #8a8a8a;
+	font-size: 15px;
+	line-height: 1.8;
+	margin: 0;
+}
+
+#about-app{
+	background-color: var(--color-footer);
+	padding: 100px 0;
+}
+
+
+.about-phone{
+	max-width: 320px;
+	transform: rotate(-15deg);
+}
+
+
+.about-title{
+	font-family: "Dosis", sans-serif;
+	font-size: 55px;
+	font-weight: 600;
+	color: var(--color-titulos);
+	margin-bottom: 25px;
+}
+
+
+.about-text{
+	font-size: 15px;
+	line-height: 1.8;
+	color: #8a8a8a;
+	max-width: 700px;
+}
+
+.testimonials {
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #8a8a8a;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 60px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: #D3E7EF;
+  border-radius: 14px;
+  padding: 32px 28px;
+  text-align: left;
+}
+
+.text {
+  color: #8a8a8a;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.user img {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user h3 {
+  font-size: 24px;
+  margin-bottom: 6px;
+  color: var(--color-titulo);
+}
+
+.user span {
+  color: #777;
+  font-size: 16px;
+}
+
+
+.screenshots {
+  padding: 80px 20px;
+ background-color:#D3E7EF;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.screenshots h2 {
+  font-size: 50px;
+  font-weight: 600;
+  color: var(--color-titulos);
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #8a8a8a;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 60px;
+}
+
+
+.slider img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+	border-radius: 14px;
+}
+
+.download {
+  padding: 90px 20px;
+  background: linear-gradient(90deg, rgba(255,115,45,1) 0%, rgba(255,49,108,1) 100%);
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.download h2 {
+  color: #fff;
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+.download-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.download-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  text-decoration: none;
+}
+
+.download-card i {
+  font-size: 60px;
+  color: var(--color-iconos-gris);
+}
+
+.download-card h3 {
+  font-size: 34px;
+  color: var(--color-titulos);
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.download-card p {
+  font-size: 20px;
+  color: var(--color-iconos-gris);
+  text-align: left;
+}
+
+
+.footer {
+  background: var(--fondo-footer);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.socials a {
+  color: #fff;
+  font-size: 28px;
+}
+
+
+.footer p {
+  color: #fff;
+  font-size: 18px;
+}
